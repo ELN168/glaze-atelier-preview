@@ -1,0 +1,1908 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="description" content="釉光所 GLAZE ATELIER｜讓光停在車身上 Light kept. 預約制頂級汽車美容、漆面鏡化拋光、分子級陶瓷鍍膜與隱形車衣工藝工坊（範例示意頁面）。">
+  <meta name="theme-color" content="#0D0D0E">
+  <title>釉光所 GLAZE ATELIER｜讓光停在車身上 Light kept.</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Noto+Sans+TC:wght@300;400;500;600&family=Noto+Serif+TC:wght@400;500;600&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg-obsidian: #0D0D0E;
+      --bg-surface: #141416;
+      --bg-elevated: #1B1B1E;
+      --text-porcelain: #EEEBE5;
+      --text-muted: rgba(238, 235, 229, 0.72);
+      --text-subtle: rgba(238, 235, 229, 0.5);
+      --accent-gold: #B9995F;
+      --accent-gold-hover: #CCA96D;
+      --accent-gold-soft: rgba(185, 153, 95, 0.14);
+      --border-hairline: rgba(238, 235, 229, 0.12);
+      --border-gold: rgba(185, 153, 95, 0.35);
+
+      --font-serif: "Cormorant Garamond", "Noto Serif TC", Georgia, "Songti TC", serif;
+      --font-sans: "Noto Sans TC", -apple-system, BlinkMacSystemFont, "PingFang TC", "Microsoft JhengHei", sans-serif;
+
+      --container-max: 1200px;
+      --section-pad: clamp(4.5rem, 9vw, 8.5rem);
+      --radius-sm: 2px;
+      --radius-md: 4px;
+      --ease-atelier: cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      background-color: var(--bg-obsidian);
+      color: var(--text-porcelain);
+      font-family: var(--font-sans);
+      font-size: 16px;
+      line-height: 1.75;
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+    }
+
+    body {
+      background-color: var(--bg-obsidian);
+      color: var(--text-porcelain);
+      overflow-x: hidden;
+    }
+
+    img {
+      display: block;
+      max-width: 100%;
+      height: auto;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    button, input, select, textarea {
+      font: inherit;
+      color: inherit;
+    }
+
+    :focus-visible {
+      outline: 2px solid var(--accent-gold);
+      outline-offset: 3px;
+    }
+
+    .sr-only {
+      position: absolute;
+      width: 1px;
+      height: 1px;
+      padding: 0;
+      margin: -1px;
+      overflow: hidden;
+      clip: rect(0, 0, 0, 0);
+      white-space: nowrap;
+      border: 0;
+    }
+
+    .container {
+      width: min(100% - 2.5rem, var(--container-max));
+      margin-inline: auto;
+    }
+
+    /* Demo Disclaimer Banner */
+    .demo-banner {
+      background-color: #161410;
+      border-bottom: 1px solid var(--border-gold);
+      color: var(--text-porcelain);
+      font-size: 0.78rem;
+      letter-spacing: 0.08em;
+      text-align: center;
+      padding: 0.55rem 1rem;
+      line-height: 1.5;
+    }
+
+    .demo-banner strong {
+      color: var(--accent-gold);
+      font-weight: 500;
+      margin-right: 0.4rem;
+    }
+
+    /* Navigation */
+    .site-header {
+      position: sticky;
+      top: 0;
+      z-index: 40;
+      background: rgba(13, 13, 14, 0.84);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      border-bottom: 1px solid var(--border-hairline);
+    }
+
+    .header-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      min-height: 4.5rem;
+      gap: 1.5rem;
+    }
+
+    .brand-mark {
+      display: inline-flex;
+      flex-direction: column;
+      line-height: 1.15;
+    }
+
+    .brand-zh {
+      font-family: var(--font-serif);
+      font-size: 1.25rem;
+      font-weight: 500;
+      letter-spacing: 0.28em;
+      color: var(--text-porcelain);
+    }
+
+    .brand-en {
+      font-family: var(--font-serif);
+      font-size: 0.68rem;
+      letter-spacing: 0.34em;
+      text-transform: uppercase;
+      color: var(--accent-gold);
+      margin-top: 0.15rem;
+    }
+
+    .nav-list {
+      display: flex;
+      align-items: center;
+      gap: 2rem;
+      list-style: none;
+    }
+
+    .nav-link {
+      font-size: 0.82rem;
+      letter-spacing: 0.14em;
+      color: var(--text-muted);
+      transition: color 0.25s ease;
+      position: relative;
+      padding-block: 0.25rem;
+    }
+
+    .nav-link::after {
+      content: "";
+      position: absolute;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      height: 1px;
+      background-color: var(--accent-gold);
+      transform: scaleX(0);
+      transform-origin: left;
+      transition: transform 0.3s var(--ease-atelier);
+    }
+
+    .nav-link:hover {
+      color: var(--text-porcelain);
+    }
+
+    .nav-link:hover::after {
+      transform: scaleX(1);
+    }
+
+    .nav-cta {
+      border: 1px solid var(--border-gold);
+      padding: 0.48rem 1.15rem;
+      font-size: 0.8rem;
+      letter-spacing: 0.16em;
+      color: var(--accent-gold);
+      border-radius: var(--radius-sm);
+      transition: background-color 0.25s ease, color 0.25s ease, border-color 0.25s ease;
+    }
+
+    .nav-cta:hover {
+      background-color: var(--accent-gold);
+      color: var(--bg-obsidian);
+      border-color: var(--accent-gold);
+    }
+
+    /* Section Utilities */
+    section {
+      padding-block: var(--section-pad);
+      position: relative;
+    }
+
+    .section-divider {
+      border-top: 1px solid var(--border-hairline);
+    }
+
+    .section-eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.85rem;
+      font-family: var(--font-serif);
+      font-size: 0.9rem;
+      letter-spacing: 0.28em;
+      text-transform: uppercase;
+      color: var(--accent-gold);
+      margin-bottom: 1.15rem;
+    }
+
+    .section-eyebrow::after {
+      content: "";
+      display: inline-block;
+      width: 2.5rem;
+      height: 1px;
+      background-color: var(--border-gold);
+    }
+
+    .section-title {
+      font-family: var(--font-serif);
+      font-size: clamp(1.9rem, 3.8vw, 3.1rem);
+      font-weight: 400;
+      line-height: 1.25;
+      letter-spacing: 0.08em;
+      color: var(--text-porcelain);
+    }
+
+    .section-subtitle-en {
+      font-family: var(--font-serif);
+      font-style: italic;
+      font-size: clamp(1rem, 1.8vw, 1.3rem);
+      color: var(--accent-gold);
+      letter-spacing: 0.08em;
+      margin-top: 0.45rem;
+    }
+
+    /* Buttons */
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.6rem;
+      padding: 0.9rem 2rem;
+      font-size: 0.88rem;
+      letter-spacing: 0.18em;
+      border-radius: var(--radius-sm);
+      cursor: pointer;
+      transition: background-color 0.28s ease, color 0.28s ease, border-color 0.28s ease, transform 0.28s var(--ease-atelier);
+      border: 1px solid transparent;
+    }
+
+    .btn-primary {
+      background-color: var(--accent-gold);
+      color: var(--bg-obsidian);
+      font-weight: 500;
+    }
+
+    .btn-primary:hover {
+      background-color: var(--accent-gold-hover);
+      transform: translateY(-1px);
+    }
+
+    .btn-outline {
+      background-color: transparent;
+      color: var(--text-porcelain);
+      border-color: rgba(238, 235, 229, 0.35);
+    }
+
+    .btn-outline:hover {
+      border-color: var(--accent-gold);
+      color: var(--accent-gold);
+    }
+
+    /* Hero */
+    .hero {
+      padding: 0;
+      min-height: calc(100svh - 7rem);
+      display: grid;
+      align-items: end;
+      position: relative;
+      overflow: hidden;
+      background-color: var(--bg-obsidian);
+    }
+
+    .hero-media {
+      position: absolute;
+      inset: 0;
+      z-index: 0;
+      background: radial-gradient(circle at 65% 35%, #24211b 0%, #0D0D0E 70%);
+    }
+
+    .hero-media img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center;
+      opacity: 0.62;
+      filter: contrast(1.06) brightness(0.88);
+    }
+
+    .hero-overlay {
+      position: absolute;
+      inset: 0;
+      z-index: 1;
+      background:
+        linear-gradient(180deg, rgba(13, 13, 14, 0.35) 0%, rgba(13, 13, 14, 0.25) 40%, rgba(13, 13, 14, 0.92) 100%),
+        linear-gradient(90deg, rgba(13, 13, 14, 0.78) 0%, rgba(13, 13, 14, 0.2) 55%, rgba(13, 13, 14, 0.45) 100%);
+    }
+
+    .hero-content {
+      position: relative;
+      z-index: 2;
+      padding-block: clamp(5rem, 11vh, 8rem) clamp(3.5rem, 8vh, 6rem);
+      display: grid;
+      gap: 1.5rem;
+      max-width: 44rem;
+    }
+
+    .hero-kicker {
+      font-family: var(--font-serif);
+      font-size: 0.88rem;
+      letter-spacing: 0.38em;
+      text-transform: uppercase;
+      color: var(--accent-gold);
+    }
+
+    .hero-title {
+      font-family: var(--font-serif);
+      font-size: clamp(2.5rem, 6.2vw, 4.75rem);
+      font-weight: 400;
+      line-height: 1.15;
+      letter-spacing: 0.12em;
+      color: var(--text-porcelain);
+    }
+
+    .hero-slogan-en {
+      font-family: var(--font-serif);
+      font-style: italic;
+      font-size: clamp(1.35rem, 2.8vw, 2rem);
+      color: var(--accent-gold);
+      letter-spacing: 0.12em;
+      font-weight: 400;
+    }
+
+    .hero-lead {
+      font-size: clamp(0.95rem, 1.4vw, 1.06rem);
+      color: var(--text-muted);
+      max-width: 34rem;
+      font-weight: 300;
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 1rem;
+      margin-top: 0.75rem;
+    }
+
+    .hero-scroll {
+      position: absolute;
+      right: clamp(1.25rem, 4vw, 3rem);
+      bottom: 2.25rem;
+      z-index: 2;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 0.65rem;
+      font-family: var(--font-serif);
+      font-size: 0.72rem;
+      letter-spacing: 0.3em;
+      text-transform: uppercase;
+      color: var(--text-subtle);
+    }
+
+    .hero-scroll-line {
+      width: 1px;
+      height: 3rem;
+      background: linear-gradient(180deg, var(--accent-gold) 0%, transparent 100%);
+    }
+
+    /* N01 Prologue */
+    .prologue-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) minmax(0, 1.25fr);
+      gap: clamp(2rem, 6vw, 5.5rem);
+      align-items: start;
+    }
+
+    .prologue-quote {
+      font-family: var(--font-serif);
+      font-size: clamp(1.45rem, 2.6vw, 2.05rem);
+      line-height: 1.55;
+      letter-spacing: 0.08em;
+      color: var(--text-porcelain);
+      border-left: 2px solid var(--accent-gold);
+      padding-left: 1.5rem;
+      margin-top: 1.8rem;
+    }
+
+    .prologue-body {
+      display: grid;
+      gap: 1.35rem;
+      color: var(--text-muted);
+      font-weight: 300;
+      font-size: 1rem;
+      padding-top: 0.4rem;
+    }
+
+    .prologue-sign {
+      margin-top: 0.75rem;
+      padding-top: 1.25rem;
+      border-top: 1px solid var(--border-hairline);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 0.75rem;
+      font-size: 0.85rem;
+      letter-spacing: 0.14em;
+      color: var(--accent-gold);
+    }
+
+    /* N02 Craft Process (3 Cards) */
+    .section-head {
+      display: flex;
+      align-items: flex-end;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 1.5rem;
+      margin-bottom: clamp(2.5rem, 5vw, 4rem);
+    }
+
+    .section-head-note {
+      max-width: 28rem;
+      color: var(--text-muted);
+      font-size: 0.94rem;
+      font-weight: 300;
+    }
+
+    .process-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 1.75rem;
+    }
+
+    .process-card {
+      background-color: var(--bg-surface);
+      border: 1px solid var(--border-hairline);
+      border-radius: var(--radius-md);
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      transition: border-color 0.35s ease, transform 0.45s var(--ease-atelier);
+    }
+
+    .process-card:hover {
+      border-color: var(--border-gold);
+      transform: translateY(-4px);
+    }
+
+    .process-media {
+      aspect-ratio: 4 / 3;
+      overflow: hidden;
+      position: relative;
+      background: linear-gradient(135deg, #1b1a17 0%, #101012 100%);
+    }
+
+    .process-media img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform 0.7s var(--ease-atelier), filter 0.5s ease;
+      filter: brightness(0.92) contrast(1.04);
+    }
+
+    .process-card:hover .process-media img {
+      transform: scale(1.04);
+      filter: brightness(1) contrast(1.06);
+    }
+
+    .process-step-tag {
+      position: absolute;
+      top: 1rem;
+      left: 1rem;
+      background: rgba(13, 13, 14, 0.82);
+      border: 1px solid var(--border-gold);
+      color: var(--accent-gold);
+      font-family: var(--font-serif);
+      font-size: 0.78rem;
+      letter-spacing: 0.22em;
+      padding: 0.28rem 0.7rem;
+      backdrop-filter: blur(6px);
+    }
+
+    .process-body {
+      padding: 1.75rem 1.65rem 2rem;
+      display: flex;
+      flex-direction: column;
+      flex: 1;
+      gap: 0.85rem;
+    }
+
+    .process-title-row {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 0.75rem;
+    }
+
+    .process-title {
+      font-family: var(--font-serif);
+      font-size: 1.55rem;
+      font-weight: 500;
+      letter-spacing: 0.14em;
+    }
+
+    .process-en {
+      font-family: var(--font-serif);
+      font-style: italic;
+      font-size: 0.92rem;
+      color: var(--accent-gold);
+      letter-spacing: 0.08em;
+    }
+
+    .process-desc {
+      color: var(--text-muted);
+      font-size: 0.92rem;
+      font-weight: 300;
+    }
+
+    .process-points {
+      margin-top: auto;
+      padding-top: 1rem;
+      border-top: 1px solid var(--border-hairline);
+      list-style: none;
+      display: grid;
+      gap: 0.45rem;
+      font-size: 0.84rem;
+      color: var(--text-subtle);
+    }
+
+    .process-points li {
+      display: flex;
+      align-items: center;
+      gap: 0.55rem;
+    }
+
+    .process-points li::before {
+      content: "";
+      width: 5px;
+      height: 1px;
+      background-color: var(--accent-gold);
+      flex-shrink: 0;
+    }
+
+    /* N03 Numbers */
+    .metrics-section {
+      background:
+        radial-gradient(ellipse at 50% 0%, rgba(185, 153, 95, 0.08) 0%, transparent 65%),
+        var(--bg-surface);
+    }
+
+    .metrics-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      border-top: 1px solid var(--border-hairline);
+      border-bottom: 1px solid var(--border-hairline);
+      margin-top: clamp(2rem, 4.5vw, 3.25rem);
+    }
+
+    .metric-item {
+      padding: clamp(2rem, 4vw, 3.25rem) clamp(1.25rem, 3vw, 2.5rem);
+      display: flex;
+      flex-direction: column;
+      gap: 0.75rem;
+      position: relative;
+    }
+
+    .metric-item + .metric-item {
+      border-left: 1px solid var(--border-hairline);
+    }
+
+    .metric-value {
+      font-family: var(--font-serif);
+      font-size: clamp(3.2rem, 6.2vw, 5rem);
+      font-weight: 400;
+      line-height: 1;
+      color: var(--accent-gold);
+      letter-spacing: 0.04em;
+      display: flex;
+      align-items: baseline;
+      gap: 0.45rem;
+    }
+
+    .metric-unit {
+      font-size: clamp(1rem, 1.8vw, 1.35rem);
+      color: var(--text-porcelain);
+      letter-spacing: 0.14em;
+      font-weight: 400;
+    }
+
+    .metric-label {
+      font-size: 1.05rem;
+      letter-spacing: 0.12em;
+      color: var(--text-porcelain);
+      font-weight: 500;
+    }
+
+    .metric-desc {
+      font-size: 0.9rem;
+      color: var(--text-muted);
+      font-weight: 300;
+      max-width: 24ch;
+    }
+
+    /* N04 Pricing & PPF */
+    .vehicle-switcher-wrap {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1.25rem;
+      padding: 1.15rem 1.4rem;
+      background-color: var(--bg-surface);
+      border: 1px solid var(--border-hairline);
+      border-radius: var(--radius-md);
+      margin-bottom: 2.25rem;
+    }
+
+    .switcher-label {
+      font-size: 0.86rem;
+      letter-spacing: 0.14em;
+      color: var(--text-muted);
+    }
+
+    .switcher-label strong {
+      color: var(--accent-gold);
+      font-weight: 500;
+      margin-left: 0.4rem;
+    }
+
+    .vehicle-tabs {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+    }
+
+    .vehicle-btn {
+      background: transparent;
+      border: 1px solid var(--border-hairline);
+      color: var(--text-muted);
+      padding: 0.55rem 1.1rem;
+      font-size: 0.84rem;
+      letter-spacing: 0.1em;
+      border-radius: var(--radius-sm);
+      cursor: pointer;
+      transition: all 0.25s ease;
+    }
+
+    .vehicle-btn:hover {
+      border-color: var(--border-gold);
+      color: var(--text-porcelain);
+    }
+
+    .vehicle-btn[aria-pressed="true"] {
+      background-color: var(--accent-gold);
+      border-color: var(--accent-gold);
+      color: var(--bg-obsidian);
+      font-weight: 500;
+    }
+
+    .pricing-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 1.6rem;
+      align-items: stretch;
+    }
+
+    .tier-card {
+      background-color: var(--bg-surface);
+      border: 1px solid var(--border-hairline);
+      border-radius: var(--radius-md);
+      padding: 2.25rem 1.85rem;
+      display: flex;
+      flex-direction: column;
+      position: relative;
+      transition: border-color 0.3s ease;
+    }
+
+    .tier-card.featured {
+      background: linear-gradient(180deg, rgba(185, 153, 95, 0.09) 0%, var(--bg-surface) 45%);
+      border-color: var(--border-gold);
+    }
+
+    .tier-badge {
+      position: absolute;
+      top: 1.35rem;
+      right: 1.35rem;
+      font-size: 0.72rem;
+      letter-spacing: 0.18em;
+      color: var(--accent-gold);
+      border: 1px solid var(--border-gold);
+      padding: 0.22rem 0.6rem;
+      border-radius: var(--radius-sm);
+    }
+
+    .tier-name-en {
+      font-family: var(--font-serif);
+      font-size: 0.84rem;
+      letter-spacing: 0.24em;
+      text-transform: uppercase;
+      color: var(--accent-gold);
+    }
+
+    .tier-name {
+      font-family: var(--font-serif);
+      font-size: 1.95rem;
+      font-weight: 500;
+      letter-spacing: 0.18em;
+      margin-top: 0.25rem;
+    }
+
+    .tier-tagline {
+      font-size: 0.88rem;
+      color: var(--text-muted);
+      margin-top: 0.4rem;
+      font-weight: 300;
+    }
+
+    .tier-price-block {
+      margin-block: 1.75rem;
+      padding-block: 1.35rem;
+      border-top: 1px solid var(--border-hairline);
+      border-bottom: 1px solid var(--border-hairline);
+    }
+
+    .tier-price {
+      display: flex;
+      align-items: baseline;
+      gap: 0.4rem;
+      font-family: var(--font-serif);
+      color: var(--text-porcelain);
+    }
+
+    .tier-currency {
+      font-size: 0.9rem;
+      letter-spacing: 0.1em;
+      color: var(--accent-gold);
+    }
+
+    .tier-amount {
+      font-size: clamp(2.15rem, 3.5vw, 2.75rem);
+      font-weight: 500;
+      letter-spacing: 0.04em;
+      line-height: 1.1;
+      transition: opacity 0.2s ease;
+    }
+
+    .tier-suffix {
+      font-family: var(--font-sans);
+      font-size: 0.85rem;
+      color: var(--text-muted);
+    }
+
+    .tier-meta {
+      font-size: 0.8rem;
+      color: var(--text-subtle);
+      margin-top: 0.45rem;
+      letter-spacing: 0.06em;
+    }
+
+    .tier-features {
+      list-style: none;
+      display: grid;
+      gap: 0.72rem;
+      margin-bottom: 2rem;
+      font-size: 0.9rem;
+      color: var(--text-muted);
+      font-weight: 300;
+    }
+
+    .tier-features li {
+      display: flex;
+      align-items: flex-start;
+      gap: 0.65rem;
+    }
+
+    .tier-features li::before {
+      content: "—";
+      color: var(--accent-gold);
+      flex-shrink: 0;
+    }
+
+    .tier-action {
+      margin-top: auto;
+      width: 100%;
+    }
+
+    .price-disclaimer {
+      margin-top: 1.5rem;
+      padding: 0.95rem 1.25rem;
+      background-color: rgba(185, 153, 95, 0.06);
+      border-left: 2px solid var(--accent-gold);
+      font-size: 0.85rem;
+      color: var(--text-muted);
+      letter-spacing: 0.04em;
+    }
+
+    /* PPF List */
+    .ppf-block {
+      margin-top: clamp(3.5rem, 7vw, 5.5rem);
+      padding-top: clamp(2.5rem, 5vw, 3.75rem);
+      border-top: 1px solid var(--border-hairline);
+    }
+
+    .ppf-header {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 1rem;
+      margin-bottom: 2rem;
+    }
+
+    .ppf-title {
+      font-family: var(--font-serif);
+      font-size: clamp(1.5rem, 2.8vw, 2.1rem);
+      font-weight: 400;
+      letter-spacing: 0.1em;
+    }
+
+    .ppf-subtitle {
+      font-size: 0.88rem;
+      color: var(--accent-gold);
+      letter-spacing: 0.14em;
+    }
+
+    .ppf-list {
+      border-top: 1px solid var(--border-hairline);
+    }
+
+    .ppf-row {
+      display: grid;
+      grid-template-columns: minmax(0, 1.3fr) minmax(0, 2fr) auto;
+      gap: 1rem 2rem;
+      align-items: center;
+      padding: 1.35rem 0.5rem;
+      border-bottom: 1px solid var(--border-hairline);
+      transition: background-color 0.25s ease;
+    }
+
+    .ppf-row:hover {
+      background-color: rgba(238, 235, 229, 0.025);
+    }
+
+    .ppf-item-name {
+      font-size: 1.02rem;
+      font-weight: 500;
+      letter-spacing: 0.08em;
+      color: var(--text-porcelain);
+    }
+
+    .ppf-item-tag {
+      display: block;
+      font-family: var(--font-serif);
+      font-size: 0.8rem;
+      color: var(--accent-gold);
+      letter-spacing: 0.16em;
+      margin-top: 0.15rem;
+    }
+
+    .ppf-item-desc {
+      font-size: 0.9rem;
+      color: var(--text-muted);
+      font-weight: 300;
+    }
+
+    .ppf-item-price {
+      text-align: right;
+      white-space: nowrap;
+      font-family: var(--font-serif);
+      font-size: 1.3rem;
+      color: var(--text-porcelain);
+      letter-spacing: 0.05em;
+    }
+
+    .ppf-item-price small {
+      display: block;
+      font-family: var(--font-sans);
+      font-size: 0.74rem;
+      color: var(--text-subtle);
+      letter-spacing: 0.06em;
+    }
+
+    /* N05 Aftercare FAQ (details) */
+    .faq-layout {
+      display: grid;
+      grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.5fr);
+      gap: clamp(2rem, 5vw, 4.5rem);
+      align-items: start;
+    }
+
+    .faq-list {
+      border-top: 1px solid var(--border-hairline);
+    }
+
+    .faq-item {
+      border-bottom: 1px solid var(--border-hairline);
+    }
+
+    .faq-item summary {
+      list-style: none;
+      cursor: pointer;
+      padding: 1.45rem 0;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1.25rem;
+      font-size: 1.02rem;
+      letter-spacing: 0.06em;
+      color: var(--text-porcelain);
+      transition: color 0.25s ease;
+    }
+
+    .faq-item summary::-webkit-details-marker {
+      display: none;
+    }
+
+    .faq-item summary:hover {
+      color: var(--accent-gold);
+    }
+
+    .faq-icon {
+      width: 1.4rem;
+      height: 1.4rem;
+      position: relative;
+      flex-shrink: 0;
+    }
+
+    .faq-icon::before,
+    .faq-icon::after {
+      content: "";
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      background-color: var(--accent-gold);
+      transition: transform 0.3s var(--ease-atelier), opacity 0.25s ease;
+    }
+
+    .faq-icon::before {
+      width: 14px;
+      height: 1px;
+      transform: translate(-50%, -50%);
+    }
+
+    .faq-icon::after {
+      width: 1px;
+      height: 14px;
+      transform: translate(-50%, -50%);
+    }
+
+    .faq-item[open] .faq-icon::after {
+      transform: translate(-50%, -50%) rotate(90deg);
+      opacity: 0;
+    }
+
+    .faq-answer {
+      padding: 0 2rem 1.6rem 0;
+      color: var(--text-muted);
+      font-size: 0.94rem;
+      font-weight: 300;
+      line-height: 1.85;
+    }
+
+    /* N06 Booking Form */
+    .booking-section {
+      background-color: var(--bg-surface);
+    }
+
+    .booking-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 0.95fr) minmax(0, 1.35fr);
+      gap: clamp(2.5rem, 6vw, 5rem);
+      align-items: start;
+    }
+
+    .studio-info {
+      display: grid;
+      gap: 1.65rem;
+      margin-top: 2rem;
+      padding-top: 2rem;
+      border-top: 1px solid var(--border-hairline);
+    }
+
+    .studio-info-item dt {
+      font-family: var(--font-serif);
+      font-size: 0.82rem;
+      letter-spacing: 0.22em;
+      text-transform: uppercase;
+      color: var(--accent-gold);
+      margin-bottom: 0.3rem;
+    }
+
+    .studio-info-item dd {
+      color: var(--text-muted);
+      font-size: 0.94rem;
+      font-weight: 300;
+    }
+
+    .booking-form {
+      background-color: var(--bg-obsidian);
+      border: 1px solid var(--border-hairline);
+      border-radius: var(--radius-md);
+      padding: clamp(1.75rem, 4vw, 2.75rem);
+      display: grid;
+      gap: 1.35rem;
+    }
+
+    .form-notice {
+      font-size: 0.82rem;
+      color: var(--accent-gold);
+      background-color: var(--accent-gold-soft);
+      border: 1px solid var(--border-gold);
+      padding: 0.7rem 1rem;
+      border-radius: var(--radius-sm);
+      letter-spacing: 0.05em;
+    }
+
+    .form-row-2 {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 1.25rem;
+    }
+
+    .field {
+      display: grid;
+      gap: 0.45rem;
+    }
+
+    .field label {
+      font-size: 0.82rem;
+      letter-spacing: 0.12em;
+      color: var(--text-muted);
+    }
+
+    .field input,
+    .field select,
+    .field textarea {
+      width: 100%;
+      background-color: var(--bg-surface);
+      border: 1px solid var(--border-hairline);
+      border-radius: var(--radius-sm);
+      padding: 0.82rem 0.95rem;
+      font-size: 0.94rem;
+      color: var(--text-porcelain);
+      transition: border-color 0.25s ease, background-color 0.25s ease;
+    }
+
+    .field input::placeholder,
+    .field textarea::placeholder {
+      color: var(--text-subtle);
+    }
+
+    .field input:focus,
+    .field select:focus,
+    .field textarea:focus {
+      outline: none;
+      border-color: var(--accent-gold);
+      background-color: var(--bg-elevated);
+    }
+
+    .field textarea {
+      min-height: 6.5rem;
+      resize: vertical;
+    }
+
+    .form-feedback {
+      display: none;
+      padding: 1.1rem 1.25rem;
+      border: 1px solid var(--border-gold);
+      background-color: rgba(185, 153, 95, 0.1);
+      border-radius: var(--radius-sm);
+      font-size: 0.9rem;
+      color: var(--text-porcelain);
+      line-height: 1.7;
+    }
+
+    .form-feedback.is-visible {
+      display: block;
+    }
+
+    /* Footer */
+    .site-footer {
+      border-top: 1px solid var(--border-hairline);
+      padding-block: 3.5rem 2.75rem;
+      background-color: var(--bg-obsidian);
+    }
+
+    .footer-inner {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1.5rem;
+    }
+
+    .footer-slogan {
+      font-family: var(--font-serif);
+      font-size: 0.95rem;
+      letter-spacing: 0.18em;
+      color: var(--text-muted);
+      margin-top: 0.5rem;
+    }
+
+    .footer-meta {
+      text-align: right;
+      font-size: 0.8rem;
+      color: var(--text-subtle);
+      line-height: 1.7;
+    }
+
+    /* Mobile Fixed Bottom Action Bar */
+    .mobile-bar {
+      display: none;
+    }
+
+    /* IntersectionObserver Reveal */
+    .reveal {
+      opacity: 0;
+      transform: translateY(24px);
+      transition: opacity 0.85s var(--ease-atelier), transform 0.85s var(--ease-atelier);
+    }
+
+    .reveal.is-visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    .reveal-delay-1 { transition-delay: 0.1s; }
+    .reveal-delay-2 { transition-delay: 0.2s; }
+
+    /* Responsive */
+    @media (max-width: 980px) {
+      .prologue-grid,
+      .process-grid,
+      .metrics-grid,
+      .pricing-grid,
+      .faq-layout,
+      .booking-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .metric-item + .metric-item {
+        border-left: none;
+        border-top: 1px solid var(--border-hairline);
+      }
+
+      .ppf-row {
+        grid-template-columns: 1fr;
+        gap: 0.5rem;
+      }
+
+      .ppf-item-price {
+        text-align: left;
+        margin-top: 0.35rem;
+      }
+
+      .nav-list {
+        gap: 1.15rem;
+      }
+    }
+
+    @media (max-width: 768px) {
+      body {
+        padding-bottom: calc(4.25rem + env(safe-area-inset-bottom, 0px));
+      }
+
+      .nav-list {
+        display: none;
+      }
+
+      .hero-scroll {
+        display: none;
+      }
+
+      .form-row-2 {
+        grid-template-columns: 1fr;
+      }
+
+      .footer-meta {
+        text-align: left;
+      }
+
+      .mobile-bar {
+        position: fixed;
+        left: 0;
+        right: 0;
+        bottom: 0;
+        z-index: 50;
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        background: rgba(13, 13, 14, 0.94);
+        backdrop-filter: blur(12px);
+        -webkit-backdrop-filter: blur(12px);
+        border-top: 1px solid var(--border-gold);
+        padding: 0.55rem 0.75rem calc(0.55rem + env(safe-area-inset-bottom, 0px));
+        gap: 0.65rem;
+      }
+
+      .mobile-bar-btn {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        gap: 0.5rem;
+        padding: 0.75rem 0.5rem;
+        border-radius: var(--radius-sm);
+        font-size: 0.88rem;
+        letter-spacing: 0.12em;
+        font-weight: 500;
+        text-align: center;
+      }
+
+      .mobile-bar-line {
+        background-color: var(--accent-gold);
+        color: var(--bg-obsidian);
+      }
+
+      .mobile-bar-call {
+        background-color: var(--bg-elevated);
+        color: var(--text-porcelain);
+        border: 1px solid var(--border-gold);
+      }
+    }
+
+    /* Reduced Motion */
+    @media (prefers-reduced-motion: reduce) {
+      html {
+        scroll-behavior: auto;
+      }
+
+      *, *::before, *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+      }
+
+      .reveal {
+        opacity: 1;
+        transform: none;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="demo-banner" role="region" aria-label="範例示意聲明">
+    <strong>範例示意頁面</strong>本頁為「釉光所 GLAZE ATELIER」品牌設計範例示意，非正式營運官網；所列價格、聯絡資訊與預約表單皆僅供展示參考。
+  </div>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#top" class="brand-mark" aria-label="釉光所 GLAZE ATELIER 回頁首">
+        <span class="brand-zh">釉光所</span>
+        <span class="brand-en">GLAZE ATELIER</span>
+      </a>
+      <nav aria-label="主導覽">
+        <ul class="nav-list">
+          <li><a class="nav-link" href="#n01">N01 序</a></li>
+          <li><a class="nav-link" href="#n02">N02 工序</a></li>
+          <li><a class="nav-link" href="#n03">N03 數字</a></li>
+          <li><a class="nav-link" href="#n04">N04 方案</a></li>
+          <li><a class="nav-link" href="#n05">N05 照護</a></li>
+          <li><a class="nav-cta" href="#n06">預約評估</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero -->
+    <section class="hero" aria-label="品牌主視覺">
+      <div class="hero-media">
+        <img src="img/hero.jpg" alt="釉光所暗室光影下的深邃車身漆面折射">
+      </div>
+      <div class="hero-overlay" aria-hidden="true"></div>
+      <div class="container hero-content">
+        <p class="hero-kicker">GLAZE ATELIER · BESPOKE PAINT CRAFT</p>
+        <h1 class="hero-title">讓光停在車身上</h1>
+        <p class="hero-slogan-en">Light kept.</p>
+        <p class="hero-lead">
+          以瓷釉般的耐心雕琢每一吋原漆厚度。全預約制獨立暗室工坊，將洗淨、鏡化拋光與分子級鍍膜收束為一場不疾不徐的光影修復儀式。
+        </p>
+        <div class="hero-actions">
+          <a href="#n04" class="btn btn-primary">探索工藝方案</a>
+          <a href="#n06" class="btn btn-outline">預約實車評估</a>
+        </div>
+      </div>
+      <div class="hero-scroll" aria-hidden="true">
+        <span>Scroll</span>
+        <span class="hero-scroll-line"></span>
+      </div>
+    </section>
+
+    <!-- N01 序 -->
+    <section id="n01" class="section-divider">
+      <div class="container prologue-grid">
+        <div class="reveal">
+          <span class="section-eyebrow">N01 · 序</span>
+          <h2 class="section-title">慢，才是收尾的本體</h2>
+          <p class="section-subtitle-en">Slow is the finish.</p>
+          <blockquote class="prologue-quote">
+            「亮澤從來不是靠藥劑堆疊出來的短暫反光，而是把干擾光線的雜訊一一退去之後，漆面原本就該有的沉靜。」
+          </blockquote>
+        </div>
+        <div class="prologue-body reveal reveal-delay-1">
+          <p>
+            在追求效率的時代，多數漆面護理被迫壓縮在數小時內完成。急促的研磨帶走過多金油層，倉促的塗層在尚未充分鍵結前便離開工坊，留下轉瞬即逝的假性光澤。
+          </p>
+          <p>
+            釉光所 GLAZE ATELIER 選擇反向而行。我們將車輛視為一件需要被理解的立體雕塑：施工前以測厚儀逐區記錄每片鈑件金油餘量，在多色溫檢視燈下辨識太陽紋、橘皮與酸雨侵蝕的微米級差異，再依車漆軟硬度客製拋光墊與研磨劑配比。
+          </p>
+          <p>
+            當表層歸於純淨平整，再由高純度二氧化矽與陶瓷釉層緩慢固化封存。讓日光在弧線間流動，讓夜色在板金上沉澱——光，於是願意停留。
+          </p>
+          <div class="prologue-sign">
+            <span>GLAZE ATELIER · 預約制漆面工藝所</span>
+            <span>By Appointment Only</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- N02 工序 -->
+    <section id="n02" class="section-divider">
+      <div class="container">
+        <div class="section-head reveal">
+          <div>
+            <span class="section-eyebrow">N02 · 工序</span>
+            <h2 class="section-title">洗、拋、鍍三境</h2>
+            <p class="section-subtitle-en">Wash · Polish · Coat</p>
+          </div>
+          <p class="section-head-note">
+            每一道工序皆於恆溫低塵暗室中獨立完成，前一道未達光學檢驗標準，絕不進入下一階段。
+          </p>
+        </div>
+
+        <div class="process-grid">
+          <article class="process-card reveal">
+            <div class="process-media">
+              <img src="img/wash.jpg" alt="軟水預洗與細節毛刷深層清潔車身縫隙" loading="lazy">
+              <span class="process-step-tag">STEP 01 · 洗</span>
+            </div>
+            <div class="process-body">
+              <div class="process-title-row">
+                <h3 class="process-title">淨洗歸零</h3>
+                <span class="process-en">Decontamination</span>
+              </div>
+              <p class="process-desc">
+                以低壓軟水與中性預洗泡沫包覆砂塵，避免二次刮傷，徹底瓦解輪拱、廠徽縫隙、膠條邊緣與漆面深層的鐵粉與柏油。
+              </p>
+              <ul class="process-points">
+                <li>RO 純水雙桶低摩擦手洗工序</li>
+                <li>漆面鐵粉、柏油與水垢化學分解</li>
+                <li>漆面脫脂與紅外線全車乾燥</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="process-card reveal reveal-delay-1">
+            <div class="process-media">
+              <img src="img/polish.jpg" alt="工匠於暗室多色溫燈下進行漆面精密拋光校正" loading="lazy">
+              <span class="process-step-tag">STEP 02 · 拋</span>
+            </div>
+            <div class="process-body">
+              <div class="process-title-row">
+                <h3 class="process-title">鏡化整平</h3>
+                <span class="process-en">Paint Correction</span>
+              </div>
+              <p class="process-desc">
+                保留最大原廠金油厚度為最高前提，透過多段低溫精密拋光消除太陽紋、螺旋紋與氧化霧化，恢復高清晰度倒影。
+              </p>
+              <ul class="process-points">
+                <li>全車多點超音波漆膜厚度量測</li>
+                <li>2700K–6500K 多色溫缺陷檢視</li>
+                <li>依漆性客製多階鏡面精修收光</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="process-card reveal reveal-delay-2">
+            <div class="process-media">
+              <img src="img/coat.jpg" alt="工匠細緻塗佈陶瓷鍍膜於深色漆面上呈現溫潤光澤" loading="lazy">
+              <span class="process-step-tag">STEP 03 · 鍍</span>
+            </div>
+            <div class="process-body">
+              <div class="process-title-row">
+                <h3 class="process-title">釉膜封存</h3>
+                <span class="process-en">Ceramic Glaze</span>
+              </div>
+              <p class="process-desc">
+                於恆溫恆濕潔淨室手工層疊施作分子級陶瓷釉膜，搭配遠紅外線均勻烘烤熟成，成就深邃溫潤如瓷釉般的持久防護。
+              </p>
+              <ul class="process-points">
+                <li>高固含量陶瓷基層與撥水頂層堆疊</li>
+                <li>遠紅外線定溫固化與 24 小時靜置</li>
+                <li>玻璃、輪框與塑料件分區專用塗層</li>
+              </ul>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- N03 數字 -->
+    <section id="n03" class="section-divider metrics-section">
+      <div class="container">
+        <div class="reveal">
+          <span class="section-eyebrow">N03 · 數字</span>
+          <h2 class="section-title">以時間為尺度的工藝紀律</h2>
+          <p class="section-subtitle-en">Measured in patience, not volume.</p>
+        </div>
+
+        <div class="metrics-grid">
+          <div class="metric-item reveal">
+            <div class="metric-value">1<span class="metric-unit">台</span></div>
+            <div class="metric-label">同場僅專注一台車</div>
+            <p class="metric-desc">獨立單車位暗室工坊，無併車排隊壓力，所有燈光與注意力只屬於您的座駕。</p>
+          </div>
+
+          <div class="metric-item reveal reveal-delay-1">
+            <div class="metric-value">48<span class="metric-unit">小時</span></div>
+            <div class="metric-label">最低留車施工與靜置</div>
+            <p class="metric-desc">涵蓋深層淨化、多階拋光、層疊塗佈與恆溫固化熟成，拒絕未乾交車。</p>
+          </div>
+
+          <div class="metric-item reveal reveal-delay-2">
+            <div class="metric-value">12<span class="metric-unit">年</span></div>
+            <div class="metric-label">漆面修復與鍍膜實戰經驗</div>
+            <p class="metric-desc">歷經日系、歐系、跑車與經典老車各類車漆特性累積的精準手感判斷。</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- N04 方案與包膜清單 -->
+    <section id="n04" class="section-divider">
+      <div class="container">
+        <div class="section-head reveal">
+          <div>
+            <span class="section-eyebrow">N04 · 方案</span>
+            <h2 class="section-title">釉膜方案與防護清單</h2>
+            <p class="section-subtitle-en">Glaze Packages &amp; Protection Film</p>
+          </div>
+          <p class="section-head-note">
+            請先選擇接近您愛車的車型尺碼以檢視對應參考起價；實際報價將依現場漆況量測後提供書面明細。
+          </p>
+        </div>
+
+        <!-- 車型切換器 -->
+        <div class="vehicle-switcher-wrap reveal">
+          <div class="switcher-label">
+            車型尺碼切換：<strong id="current-vehicle-label">小型車 / 掀背</strong>
+          </div>
+          <div class="vehicle-tabs" role="group" aria-label="選擇車型尺碼">
+            <button type="button" class="vehicle-btn" data-size="compact" data-label="小型車 / 掀背" aria-pressed="true">小型車 / 掀背</button>
+            <button type="button" class="vehicle-btn" data-size="sedan" data-label="中型房車 / 雙門跑車" aria-pressed="false">房車 / 跑車</button>
+            <button type="button" class="vehicle-btn" data-size="suv" data-label="休旅車 / SUV" aria-pressed="false">休旅車 / SUV</button>
+            <button type="button" class="vehicle-btn" data-size="mpv" data-label="大型旗艦 / MPV" aria-pressed="false">大型旗艦 / MPV</button>
+          </div>
+        </div>
+
+        <!-- 三大鍍膜方案 -->
+        <div class="pricing-grid" aria-live="polite">
+          <article class="tier-card reveal">
+            <span class="tier-name-en">GLAZE PURE</span>
+            <h3 class="tier-name">釉淨</h3>
+            <p class="tier-tagline">新車交車防護與基礎光澤封存</p>
+            <div class="tier-price-block">
+              <div class="tier-price">
+                <span class="tier-currency">NT$</span>
+                <span class="tier-amount" data-tier="pure">12,800</span>
+                <span class="tier-suffix">起</span>
+              </div>
+              <p class="tier-meta">預計留車 24–36 小時｜單層結晶釉膜</p>
+            </div>
+            <ul class="tier-features">
+              <li>全車軟水深層淨洗、鐵粉柏油與水垢歸零</li>
+              <li>一階漆面提亮修整（消除輕微交車細紋）</li>
+              <li>全車漆面單層 9H 陶瓷釉膜塗佈</li>
+              <li>前檔玻璃油膜清潔與撥水鍍膜</li>
+              <li>交車附專屬漆面照護手冊與首次檢視保養</li>
+            </ul>
+            <a href="#n06" class="btn btn-outline tier-action" data-select-plan="釉淨 GLAZE PURE">預約此方案評估</a>
+          </article>
+
+          <article class="tier-card featured reveal reveal-delay-1">
+            <span class="tier-badge">主理推薦</span>
+            <span class="tier-name-en">GLAZE LUMEN</span>
+            <h3 class="tier-name">釉光</h3>
+            <p class="tier-tagline">深度鏡化校正與雙層高折射封存</p>
+            <div class="tier-price-block">
+              <div class="tier-price">
+                <span class="tier-currency">NT$</span>
+                <span class="tier-amount" data-tier="lumen">22,800</span>
+                <span class="tier-suffix">起</span>
+              </div>
+              <p class="tier-meta">預計留車 48 小時｜雙層複合陶瓷釉膜</p>
+            </div>
+            <ul class="tier-features">
+              <li>全車深層淨洗、縫隙細刷與漆膜測厚建檔</li>
+              <li>二階無痕鏡化拋光（約 80% 太陽紋校正）</li>
+              <li>高硬度基層＋高滑順疏水頂層雙層釉膜</li>
+              <li>全車玻璃撥水塗層、輪框面與塑料件還原封護</li>
+              <li>遠紅外線定溫烘烤熟成＋年度漆況健檢</li>
+            </ul>
+            <a href="#n06" class="btn btn-primary tier-action" data-select-plan="釉光 GLAZE LUMEN">預約此方案評估</a>
+          </article>
+
+          <article class="tier-card reveal reveal-delay-2">
+            <span class="tier-name-en">GLAZE ARCHIVE</span>
+            <h3 class="tier-name">釉藏</h3>
+            <p class="tier-tagline">收藏級極致整平與多層旗艦防護</p>
+            <div class="tier-price-block">
+              <div class="tier-price">
+                <span class="tier-currency">NT$</span>
+                <span class="tier-amount" data-tier="archive">36,800</span>
+                <span class="tier-suffix">起</span>
+              </div>
+              <p class="tier-meta">預計留車 72 小時｜三層旗艦陶瓷釉膜</p>
+            </div>
+            <ul class="tier-features">
+              <li>全車精細拆洗清潔與完整漆膜厚度檢測報告</li>
+              <li>多階客製鏡面校正（追求 90%+ 倒影清晰度）</li>
+              <li>三層高厚度旗艦陶瓷與彈性頂層封存</li>
+              <li>含拆卸四輪內外框鍍膜、卡鉗防護與內裝皮件養護</li>
+              <li>附專屬維護組與兩次年度深層回廠整護</li>
+            </ul>
+            <a href="#n06" class="btn btn-outline tier-action" data-select-plan="釉藏 GLAZE ARCHIVE">預約此方案評估</a>
+          </article>
+        </div>
+
+        <p class="price-disclaimer reveal">
+          ※ 以上金額均為「參考起價」，最終報價將依實車漆面狀況（如深層刮痕、重度水垢、二次烤漆、特殊消光漆或高難度深色車漆）與現場評估為準。
+        </p>
+
+        <!-- 包膜清單 -->
+        <div class="ppf-block reveal">
+          <div class="ppf-header">
+            <h3 class="ppf-title">隱形車衣與局部包膜清單</h3>
+            <span class="ppf-subtitle">TPU PAINT PROTECTION FILM · 參考起價依車況評估</span>
+          </div>
+          <div class="ppf-list">
+            <div class="ppf-row">
+              <div>
+                <div class="ppf-item-name">迎風面核心防護套組</div>
+                <span class="ppf-item-tag">FRONT IMPACT PACKAGE</span>
+              </div>
+              <p class="ppf-item-desc">涵蓋前保險桿、引擎蓋、左右前葉子板、頭燈與後視鏡，抵禦高速跳石與蟲屍侵蝕。</p>
+              <div class="ppf-item-price">NT$ 38,000 起<small>參考起價｜依車型與版型</small></div>
+            </div>
+
+            <div class="ppf-row">
+              <div>
+                <div class="ppf-item-name">全車亮面自修復隱形車衣</div>
+                <span class="ppf-item-tag">FULL BODY GLOSS PPF</span>
+              </div>
+              <p class="ppf-item-desc">8.5 mil 脂肪族 TPU 膜料，高透亮抗黃變、具遇熱微痕自癒特性，收邊隱藏不留白線。</p>
+              <div class="ppf-item-price">NT$ 118,000 起<small>參考起價｜依實車評估</small></div>
+            </div>
+
+            <div class="ppf-row">
+              <div>
+                <div class="ppf-item-name">全車絲緞消光保護膜</div>
+                <span class="ppf-item-tag">FULL BODY SATIN / MATTE PPF</span>
+              </div>
+              <p class="ppf-item-desc">將原車亮面漆轉化為細膩絲緞消光質感，同時保留完整抗石擊與耐候防護力。</p>
+              <div class="ppf-item-price">NT$ 128,000 起<small>參考起價｜依實車評估</small></div>
+            </div>
+
+            <div class="ppf-row">
+              <div>
+                <div class="ppf-item-name">日常高磨損局部防護組</div>
+                <span class="ppf-item-tag">ESSENTIAL TOUCH POINTS</span>
+              </div>
+              <p class="ppf-item-desc">四門碗、門邊防撞條、迎賓踏板、後箱裝載口與 B/C 柱鋼琴烤漆飾條精準貼覆。</p>
+              <div class="ppf-item-price">NT$ 6,800 起<small>參考起價｜可加購搭配鍍膜</small></div>
+            </div>
+
+            <div class="ppf-row">
+              <div>
+                <div class="ppf-item-name">內裝鋼琴烤漆與中控螢幕膜</div>
+                <span class="ppf-item-tag">INTERIOR TRIM PROTECTION</span>
+              </div>
+              <p class="ppf-item-desc">專車開版包覆中控飾板、排檔座與觸控螢幕，杜絕擦拭細紋與指紋油污殘留。</p>
+              <div class="ppf-item-price">NT$ 4,500 起<small>參考起價｜依車室件數</small></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- N05 照護 FAQ -->
+    <section id="n05" class="section-divider">
+      <div class="container faq-layout">
+        <div class="reveal">
+          <span class="section-eyebrow">N05 · 照護</span>
+          <h2 class="section-title">交車之後的光澤守則</h2>
+          <p class="section-subtitle-en">Aftercare &amp; FAQ</p>
+          <p class="section-head-note" style="margin-top: 1.25rem;">
+            好的鍍膜與車衣需要正確的日常洗護配合。以下整理車主最常詢問的養護觀念與施工細節。
+          </p>
+        </div>
+
+        <div class="faq-list reveal reveal-delay-1">
+          <details class="faq-item" open>
+            <summary>
+              <span>鍍膜交車後多久可以洗車？遇雨怎麼辦？</span>
+              <span class="faq-icon" aria-hidden="true"></span>
+            </summary>
+            <div class="faq-answer">
+              本工坊皆於室內完成紅外線烘烤與靜置固化，交車後即可正常行駛，遇雨無須過度緊張，返家後以乾淨超細纖維布輕吸水分或待自然陰乾即可。但為確保結晶層達到最完整的化學鍵結，建議交車後 7 天內暫時避免使用洗車精或高壓水槍近距離沖洗。
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary>
+              <span>平日應該如何清洗保養，才能維持撥水與光澤？</span>
+              <span class="faq-icon" aria-hidden="true"></span>
+            </summary>
+            <div class="faq-answer">
+              建議每 2 至 3 週以中性泡沫進行手工洗車，避免進入隧道式毛刷洗車機，也不建議在車漆高溫日曬時洗車或讓生水於車身自然曬乾。若沾染鳥糞、樹汁或蟲屍，請儘早以濕潤軟布輕敷軟化後擦除，防止酸性物質滲蝕表層。
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary>
+              <span>鍍膜與隱形車衣（PPF）該如何選擇？可以同時施作嗎？</span>
+              <span class="faq-icon" aria-hidden="true"></span>
+            </summary>
+            <div class="faq-answer">
+              陶瓷鍍膜的核心優勢在於高透亮度、抗紫外線氧化、抗化學侵蝕與好洗車；隱形車衣（PPF）則具備實體厚度，能有效吸收高速跳石衝擊與輕微刮擦。若常行駛高速道路，推薦「迎風面車衣＋全車陶瓷鍍膜」的複合配置，兼顧抗石擊與極致光澤。
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary>
+              <span>新車剛交車還需要拋光整平嗎？</span>
+              <span class="faq-icon" aria-hidden="true"></span>
+            </summary>
+            <div class="faq-answer">
+              多數新車在出廠運輸、PDI 整備與交車清潔過程中，漆面往往已存在肉眼不易察覺的細微太陽紋、殘蠟或水垢。我們不會對新車進行過度切削，而是依實車測厚結果進行微幅精修提亮，讓金油層在最佳折射狀態下封入釉膜。
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary>
+              <span>為何需要 48 小時以上留車？現場評估需要費用嗎？</span>
+              <span class="faq-icon" aria-hidden="true"></span>
+            </summary>
+            <div class="faq-answer">
+              徹底的縫隙淨化、低溫多階拋光與鍍膜層間固化都需要充裕時間，縮短工時往往只能犧牲平整度或熟成品質。預約制現場檢視漆況與測厚諮詢完全免費，我們會於檢視後說明漆面現況並提供透明報價，由您從容決定。
+            </div>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- N06 預約 -->
+    <section id="n06" class="section-divider booking-section">
+      <div class="container booking-grid">
+        <div class="reveal">
+          <span class="section-eyebrow">N06 · 預約</span>
+          <h2 class="section-title">預約專屬暗室時段</h2>
+          <p class="section-subtitle-en">Private Consultation</p>
+          <p class="section-head-note" style="margin-top: 1.25rem;">
+            因每日僅專注服務一台座駕，所有實車評估與施工皆採預約制。留下您的車款與期望時段，主理人將與您確認專屬進場時間。
+          </p>
+
+          <dl class="studio-info">
+            <div class="studio-info-item">
+              <dt>工坊位置（示意）</dt>
+              <dd>台北市內湖區光影工藝巷 18 號 1 樓（預約制獨立車位）</dd>
+            </div>
+            <div class="studio-info-item">
+              <dt>預約服務時間</dt>
+              <dd>週二至週日 10:00 – 19:00（週一公休與設備養護）</dd>
+            </div>
+            <div class="studio-info-item">
+              <dt>專線與 LINE（示意）</dt>
+              <dd>02-0000-0000 ｜ LINE ID：@glaze-atelier-demo</dd>
+            </div>
+          </dl>
+        </div>
+
+        <form class="booking-form reveal reveal-delay-1" id="booking-form" novalidate>
+          <div class="form-notice">
+            表單介面示意：送出後僅於本頁顯示預約確認範例，不會傳送或儲存任何個人資料。
+          </div>
+
+          <div class="form-row-2">
+            <div class="field">
+              <label for="owner-name">車主稱謂 *</label>
+              <input id="owner-name" name="name" type="text" placeholder="例如：陳先生 / 林小姐" required>
+            </div>
+            <div class="field">
+              <label for="owner-phone">聯絡電話 *</label>
+              <input id="owner-phone" name="phone" type="tel" placeholder="09XX-XXX-XXX" required>
+            </div>
+          </div>
+
+          <div class="form-row-2">
+            <div class="field">
+              <label for="car-model">車款、車色與年份 *</label>
+              <input id="car-model" name="car" type="text" placeholder="例如：2025 Porsche Macan 黑色" required>
+            </div>
+            <div class="field">
+              <label for="service-plan">感興趣項目</label>
+              <select id="service-plan" name="plan">
+                <option value="現場實車漆況評估">尚不確定，預約現場漆況評估</option>
+                <option value="釉淨 GLAZE PURE">釉淨 GLAZE PURE（12,800 起）</option>
+                <option value="釉光 GLAZE LUMEN">釉光 GLAZE LUMEN（22,800 起）</option>
+                <option value="釉藏 GLAZE ARCHIVE">釉藏 GLAZE ARCHIVE（36,800 起）</option>
+                <option value="隱形車衣 / 局部包膜">隱形車衣 PPF / 局部包膜</option>
+                <option value="迎風面車衣＋全車鍍膜">迎風面車衣＋全車鍍膜複合方案</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="field">
+            <label for="preferred-date">期望預約日期與時段</label>
+            <input id="preferred-date" name="date" type="text" placeholder="例如：本週六下午 14:00，或下週平日">
+          </div>
+
+          <div class="field">
+            <label for="car-notes">漆況描述或特別需求（選填）</label>
+            <textarea id="car-notes" name="notes" placeholder="例如：剛交車尚未洗過、引擎蓋有些許水痕或太陽紋、平常停放戶外等"></textarea>
+          </div>
+
+          <button type="submit" class="btn btn-primary">送出預約評估示意</button>
+
+          <div id="form-feedback" class="form-feedback" role="status" aria-live="polite"></div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <div class="brand-mark">
+          <span class="brand-zh">釉光所</span>
+          <span class="brand-en">GLAZE ATELIER</span>
+        </div>
+        <p class="footer-slogan">讓光停在車身上 · Light kept.</p>
+      </div>
+      <div class="footer-meta">
+        <p>本頁為品牌視覺與版面範例示意，非正式營運官網。</p>
+        <p>所有方案金額皆為參考起價，實際依實車漆況現場報價為準。</p>
+        <p>&copy; GLAZE ATELIER Concept Demo.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- 手機響應式底部 LINE 與電話鈕 -->
+  <div class="mobile-bar" role="region" aria-label="快速聯絡按鈕">
+    <a href="#n06" class="mobile-bar-btn mobile-bar-line" id="mobile-line-btn" aria-label="LINE 線上諮詢（範例示意跳轉預約區）">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+        <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/>
+      </svg>
+      <span>LINE 諮詢</span>
+    </a>
+    <a href="tel:0200000000" class="mobile-bar-btn mobile-bar-call" aria-label="撥打預約電話（示意號碼）">
+      <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+        <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+      </svg>
+      <span>電話預約</span>
+    </a>
+  </div>
+
+  <script>
+    (function () {
+      'use strict';
+
+      // 1. IntersectionObserver fade-in reveal with reduced-motion support
+      const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      const revealNodes = document.querySelectorAll('.reveal');
+
+      if (prefersReducedMotion || !('IntersectionObserver' in window)) {
+        revealNodes.forEach(function (el) {
+          el.classList.add('is-visible');
+        });
+      } else {
+        const observer = new IntersectionObserver(function (entries, obs) {
+          entries.forEach(function (entry) {
+            if (entry.isIntersecting) {
+              entry.target.classList.add('is-visible');
+              obs.unobserve(entry.target);
+            }
+          });
+        }, {
+          threshold: 0.12,
+          rootMargin: '0px 0px -40px 0px'
+        });
+
+        revealNodes.forEach(function (el) {
+          observer.observe(el);
+        });
+      }
+
+      // 2. Vehicle size pricing switcher
+      const priceTable = {
+        compact: { pure: 12800, lumen: 22800, archive: 36800 },
+        sedan:   { pure: 14800, lumen: 25800, archive: 40800 },
+        suv:     { pure: 16800, lumen: 28800, archive: 44800 },
+        mpv:     { pure: 18800, lumen: 31800, archive: 48800 }
+      };
+
+      const formatter = new Intl.NumberFormat('zh-TW');
+      const vehicleBtns = document.querySelectorAll('.vehicle-btn');
+      const vehicleLabel = document.getElementById('current-vehicle-label');
+      const amountNodes = document.querySelectorAll('.tier-amount');
+
+      vehicleBtns.forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          const sizeKey = btn.getAttribute('data-size');
+          const labelText = btn.getAttribute('data-label');
+          const prices = priceTable[sizeKey];
+          if (!prices) return;
+
+          vehicleBtns.forEach(function (b) {
+            b.setAttribute('aria-pressed', b === btn ? 'true' : 'false');
+          });
+
+          if (vehicleLabel) {
+            vehicleLabel.textContent = labelText;
+          }
+
+          amountNodes.forEach(function (node) {
+            const tier = node.getAttribute('data-tier');
+            if (prices[tier] !== undefined) {
+              node.textContent = formatter.format(prices[tier]);
+            }
+          });
+        });
+      });
+
+      // 3. Pre-select plan in booking form when clicking tier CTA
+      const planSelect = document.getElementById('service-plan');
+      document.querySelectorAll('[data-select-plan]').forEach(function (link) {
+        link.addEventListener('click', function () {
+          const chosen = link.getAttribute('data-select-plan');
+          if (planSelect && chosen) {
+            planSelect.value = chosen;
+          }
+        });
+      });
+
+      // 4. Demo booking form handler
+      const bookingForm = document.getElementById('booking-form');
+      const feedback = document.getElementById('form-feedback');
+
+      if (bookingForm && feedback) {
+        bookingForm.addEventListener('submit', function (event) {
+          event.preventDefault();
+
+          const name = bookingForm.elements['name'].value.trim();
+          const phone = bookingForm.elements['phone'].value.trim();
+          const car = bookingForm.elements['car'].value.trim();
+          const plan = bookingForm.elements['plan'].value;
+
+          if (!name || !phone || !car) {
+            feedback.textContent = '請填寫車主稱謂、聯絡電話與車款資訊，以完成預約示意。';
+            feedback.classList.add('is-visible');
+            return;
+          }
+
+          feedback.textContent =
+            '【範例示意確認】感謝 ' + name + ' 預約「' + plan + '」（' + car +
+            '）。此頁面僅為設計展示示意，表單內容不會實際送出或留存。';
+          feedback.classList.add('is-visible');
+          bookingForm.reset();
+        });
+      }
+    })();
+  </script>
+</body>
+</html>
